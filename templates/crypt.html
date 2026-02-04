@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='crypt.css') }}">
+</head>
+<body>
+    <h3>{{message}}</h3>
+    <div class="form-box" >
+        <h2>House Stark</h2>
+        <form class="login-form" method="post">
+            <input type="text" name="username" placeholder="Username">
+            <input type="text" name="password" placeholder="Password" >
+            <button>Sign In</button>
+        </form>
+    </div>
+</body>
+</html>
